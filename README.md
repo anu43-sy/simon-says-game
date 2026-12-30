@@ -1,7 +1,7 @@
 # Simon Says Game
 
 A classic memory-based web game built with HTML, CSS, and JavaScript. Watch the color sequence flash and repeat it in the exact order to advance through the levels.
-
+ https://anu43-sy.github.io/simon-says-game/
 ## Features
 
 - Random color sequence generation with flash animations
